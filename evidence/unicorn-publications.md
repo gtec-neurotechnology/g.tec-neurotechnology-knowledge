@@ -25,7 +25,7 @@ Studies by g.tec and by independent groups that recorded EEG with the Unicorn Hy
 
 - **Schreiner L, Wipprecht A, Olyanasab A, Sieghartsleitner S, Pretl H, Guger C (2025).** *Brain–computer-interface-driven artistic expression: real-time cognitive visualization in the pangolin scales animatronic dress and screen dress.* Frontiers in Human Neuroscience. [doi:10.3389/fnhum.2025.1516776](https://doi.org/10.3389/fnhum.2025.1516776)
 - **Luz María AV et al. (2025).** *EEG data of museum visitors experiencing visual and audiovisual simulations of Edzná, an archaeological site in Mexico.* Data in Brief. Recorded with the Unicorn Hybrid Black. [doi:10.1016/j.dib.2025.111855](https://doi.org/10.1016/j.dib.2025.111855)
-- **g.tec (2025).** [Unicorn BCI Core-8 EEG datasets](https://github.com/unicorn-bi/Unicorn-BCI-Core-8-EEG-Datasets): open raw and preprocessed recordings (resting state, auditory, visual, motor paradigms).
+- **g.tec (2025).** [Unicorn BCI Core-8 EEG datasets](https://github.com/gtec-neurotechnology/data-unicorn-bci-core-8-examples): open raw and preprocessed recordings (resting state, auditory, visual, motor paradigms).
 
 ## Independent reviews
 

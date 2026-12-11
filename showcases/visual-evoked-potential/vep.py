@@ -1,6 +1,6 @@
 # Pattern-reversal VEP from the open Unicorn BCI Core-8 dataset.
 # Usage: python vep.py UnicornRawDataRecorder_15_07_2026_16_32_310.csv vep.png
-# Data: https://github.com/unicorn-bi/Unicorn-BCI-Core-8-EEG-Datasets/tree/main/Datasets/VEPReversal/raw
+# Data: https://github.com/gtec-neurotechnology/data-unicorn-bci-core-8-examples/tree/main/Datasets/VEPReversal/raw
 import sys,numpy as np
 from scipy.signal import butter,filtfilt,iirnotch
 f=sys.argv[1]; out=sys.argv[2]

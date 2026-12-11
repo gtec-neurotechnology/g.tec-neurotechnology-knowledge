@@ -11,7 +11,7 @@
 
 ## Data and method
 - **Device:** Unicorn BCI Core-8, 8 channels (Fz, C3, Cz, C4, Pz, PO7, POz, PO8), 250 Hz, g.SAHARA hybrid electrodes **without gel**, right-mastoid reference, recorded in an office.
-- **Data:** the raw CSV from the open [Unicorn BCI Core-8 EEG datasets](https://github.com/unicorn-bi/Unicorn-BCI-Core-8-EEG-Datasets/tree/main/Datasets/VEPReversal) (one participant, 100 reversals).
+- **Data:** the raw CSV from the open [Unicorn BCI Core-8 EEG datasets](https://github.com/gtec-neurotechnology/data-unicorn-bci-core-8-examples/tree/main/Datasets/VEPReversal) (one participant, 100 reversals).
 - **Processing** ([vep.py](vep.py)): 0.5–40 Hz band-pass and 50/100 Hz notch filters (zero-phase), epochs from −100 to 700 ms around each reversal, baseline correction on −100 to 0 ms, average of all 100 epochs, POz minus Fz. No trials rejected, no artifact correction.
 
 To run it: `pip install numpy scipy matplotlib`, download the raw CSV, then `python vep.py UnicornRawDataRecorder_15_07_2026_16_32_310.csv vep.png`.

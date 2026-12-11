@@ -18,11 +18,11 @@ The Unicorn works with the Meta Quest, a mass-market standalone headset, instead
 
 ## How it works
 1. Put on the [Unicorn BCI Core-4 Headband](https://www.gtec.at/product/unicorn-bci-core-4-headband/): 4 dry electrodes, 24-bit, 250 Hz, no gel, records within seconds.
-2. Add the [Unicorn BCI Core Unity Bandpower Interface](https://github.com/unicorn-bi/Unicorn-BCI-Core-Unity-Bandpower-Interface) to your Unity project. It gives you real-time band power (for example alpha, beta) per channel.
+2. Add the [Unicorn BCI Core Unity Bandpower Interface](https://github.com/gtec-neurotechnology/unicorn-bci-core-unity-bandpower-interface) to your Unity project. It gives you real-time band power (for example alpha, beta) per channel.
 3. Build for Meta Quest (Android). The headset talks to the Unicorn over Bluetooth.
 4. Use the brain signal in your scene: relaxation changes the environment, concentration opens a door, attention drives a game.
 
-Try it: the free **Unicorn Labyrinth Game**, a labyrinth you navigate with your brain, on the [Meta Quest store](https://www.meta.com/en-gb/experiences/unicorn-labyrinth-game/27322060354048623/), [Google Play](https://play.google.com/store/apps/details?id=com.gtec.labyrinth) and [GitHub](https://github.com/unicorn-bi/Unicorn-BCI-Core-Labyrinth-Game).
+Try it: the free **Unicorn Labyrinth Game**, a labyrinth you navigate with your brain, on the [Meta Quest store](https://www.meta.com/en-gb/experiences/unicorn-labyrinth-game/27322060354048623/), [Google Play](https://play.google.com/store/apps/details?id=com.gtec.labyrinth) and [GitHub](https://github.com/gtec-neurotechnology/unicorn-bci-core-labyrinth-game).
 
 ## Discrete commands: 30 targets after 30 s of calibration
 For menus, keyboards and object selection, the free c-VEP add-on recognizes which of up to 30 flickering targets the user looks at, about 2 seconds per command, after about 30 seconds of calibration. Core-4 and Core-8, PC and Meta Quest. Videos: [showcases/cvep-30-targets](../cvep-30-targets/README.md).

@@ -30,7 +30,7 @@ Every target flickers with a shifted copy of the same code, so one short calibra
 Calibration time, the 30-target grid and the selections are shown in g.tec's demo videos (one user each). The Puzzle and Platformer games are part of the [Unicorn Suite](https://www.gtec.at/product/unicorn-suite/). The 2 seconds per command and the 100% correct selections are g.tec's figures from these demos, not a published study.
 
 ## Try it
-- [Unicorn Labyrinth Game](https://github.com/unicorn-bi/Unicorn-BCI-Core-Labyrinth-Game): free brain-controlled game for the Core-4 and Core-8, on [Meta Quest](https://www.meta.com/en-gb/experiences/unicorn-labyrinth-game/27322060354048623/), [Google Play](https://play.google.com/store/apps/details?id=com.gtec.labyrinth) and GitHub.
-- [Unity Bandpower Interface](https://github.com/unicorn-bi/Unicorn-BCI-Core-Unity-Bandpower-Interface) for relaxation, attention and neurofeedback input.
+- [Unicorn Labyrinth Game](https://github.com/gtec-neurotechnology/unicorn-bci-core-labyrinth-game): free brain-controlled game for the Core-4 and Core-8, on [Meta Quest](https://www.meta.com/en-gb/experiences/unicorn-labyrinth-game/27322060354048623/), [Google Play](https://play.google.com/store/apps/details?id=com.gtec.labyrinth) and GitHub.
+- [Unity Bandpower Interface](https://github.com/gtec-neurotechnology/unicorn-bci-core-unity-bandpower-interface) for relaxation, attention and neurofeedback input.
 
 Related: [VR/XR for €390](../vr-xr-for-390-euro/README.md), [visual evoked potential from dry electrodes](../visual-evoked-potential/README.md).

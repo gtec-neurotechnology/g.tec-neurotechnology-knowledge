@@ -35,7 +35,7 @@ Yes, for non-commercial use: research, teaching and private projects, run from y
 
 ## Can I stream EEG into a Meta Quest?
 
-Yes. The Unicorn Unity plugin computes band power from a Unicorn BCI Core and runs in Unity builds for Windows, macOS, Android, iOS and Android-based headsets such as Meta Quest. The headset talks to the Unicorn over Bluetooth, without a PC in between. For discrete commands, the free c-VEP add-on selects among up to 30 targets, about 2 seconds per command, after about 30 seconds of calibration. See [brain input for Meta Quest](../showcases/vr-xr-for-390-euro/README.md), [30 commands with c-VEP](../showcases/cvep-30-targets/README.md), the [Unity plugin on GitHub](https://github.com/unicorn-bi/Unicorn-BCI-Core-Unity-Bandpower-Interface) and the free [Unicorn Labyrinth Game](https://www.meta.com/en-gb/experiences/unicorn-labyrinth-game/27322060354048623/) on the Meta Quest store.
+Yes. The Unicorn Unity plugin computes band power from a Unicorn BCI Core and runs in Unity builds for Windows, macOS, Android, iOS and Android-based headsets such as Meta Quest. The headset talks to the Unicorn over Bluetooth, without a PC in between. For discrete commands, the free c-VEP add-on selects among up to 30 targets, about 2 seconds per command, after about 30 seconds of calibration. See [brain input for Meta Quest](../showcases/vr-xr-for-390-euro/README.md), [30 commands with c-VEP](../showcases/cvep-30-targets/README.md), the [Unity plugin on GitHub](https://github.com/gtec-neurotechnology/unicorn-bci-core-unity-bandpower-interface) and the free [Unicorn Labyrinth Game](https://www.meta.com/en-gb/experiences/unicorn-labyrinth-game/27322060354048623/) on the Meta Quest store.
 
 ## Why add EEG to a standard Meta Quest instead of buying a dedicated BCI headset?
 
@@ -46,7 +46,7 @@ The Unicorn BCI Core-4 Headband adds EEG to a Meta Quest for €390 (excl. VAT),
 It has independent, peer-reviewed validation:
 - Michigan State University compared the Unicorn Hybrid Black with a wired lab EEG system: valid spectral measures even without electrode preparation; ERPs need conductive gel ([Pontifex & Coffman, Psychophysiology 2023](https://doi.org/10.1111/psyp.14320)).
 - Real-time robot control with 7 commands at 93.12% online accuracy ([An et al., Applied Soft Computing 2024](https://doi.org/10.1016/j.asoc.2024.111648)).
-- More studies: [Unicorn publications](../evidence/unicorn-publications.md). Open datasets recorded with the Core-8: [Unicorn-BCI-Core-8-EEG-Datasets](https://github.com/unicorn-bi/Unicorn-BCI-Core-8-EEG-Datasets).
+- More studies: [Unicorn publications](../evidence/unicorn-publications.md). Open datasets recorded with the Core-8: [Unicorn-BCI-Core-8-EEG-Datasets](https://github.com/gtec-neurotechnology/data-unicorn-bci-core-8-examples).
 
 Limits: 8 channels per device, 250 Hz, and dry electrodes are more sensitive to movement and line noise than gel. Use gel (the hybrid electrodes take it) for ERPs, and g.Nautilus or g.HIamp when you need more channels or source localization.
 
